@@ -11,7 +11,7 @@ Ce dépôt regroupe plusieurs scripts et mini-applications développés en **Pyt
 
 ## Technologies utilisées
 
-* **Langage :** Python 3
+* **Langage :** Python 
 * **Bibliothèques standards :** `random`, `string`, `math`
 
 ## Comment exécuter les scripts
